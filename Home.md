@@ -16,3 +16,7 @@ AeroDesk 全平台远程桌面（WebRTC SFU + Rust 客户端核心）的产品�
 - [[Risks|关键风险与对策]]
 - [[Code-Reuse|代码复用策略]]
 - [[Pitfalls|已踩坑记录（平台适配必读）]]
+
+## 最近更新
+
+- **2026-08-03**：Web 端架构修订——浏览器原生 WebRTC（弃用 Slint/WASM，PR #16 已合并）；UI 对齐 RustDesk（#22–#25）；服务端收口完成（#5 关闭）。
