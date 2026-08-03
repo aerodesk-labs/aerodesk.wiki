@@ -10,3 +10,5 @@
 | Wayland 采集/注入 | Linux 兼容性 | PipeWire portal + XWayland 回退 |
 | 硬件编码器 AV1 覆盖不均 | 老设备无法 AV1 | HEVC/H.264 自动降级链 |
 | HEVC 专利授权费 | 商业化成本 | AV1 优先策略 + 法律评估 |
+| TLS 证书静默回退（#11） | 生产加载失败时静默使用仓库内嵌开发证书（私钥公开），可被 MITM | CERT_FILE/KEY_FILE 显式配置后 fail fast；未配置才允许回退内嵌证书 |
+| JWT 角色授权绕过（#12） | 客户端自报 role，viewer token 也可发布媒体注入 | SFU 侧校验 token 角色与发布权限，不信任客户端自报 |
