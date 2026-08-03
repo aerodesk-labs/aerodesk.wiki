@@ -1,1 +1,18 @@
-Welcome to the aerodesk wiki!
+# AeroDesk 产品决策记录
+
+AeroDesk 全平台远程桌面（WebRTC SFU + Rust 客户端核心）的产品决策与背景文档。
+
+**任务跟踪不在这里**：
+- Issues：<https://github.com/aerodesk-labs/aerodesk/issues>
+- Projects 看板：<https://github.com/orgs/aerodesk-labs/projects/1>
+- Discussions：<https://github.com/aerodesk-labs/aerodesk/discussions>
+- 代码与快速上手：仓库 [README](https://github.com/aerodesk-labs/aerodesk#readme)
+
+## 页面导航
+
+- [[Platform-Roles|平台角色矩阵（硬约束）]]
+- [[Architecture|总体架构]]
+- [[Tech-Selection|技术选型（决策记录）]]
+- [[Risks|关键风险与对策]]
+- [[Code-Reuse|代码复用策略]]
+- [[Pitfalls|已踩坑记录（平台适配必读）]]
