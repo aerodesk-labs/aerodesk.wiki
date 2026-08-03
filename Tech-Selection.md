@@ -21,4 +21,4 @@
 - **2026-08-03 Web 架构**：Web 端**不用 Slint/WASM**——浏览器自带完整 WebRTC 栈（ICE/DTLS/SRTP/SCTP），
   硬编译 str0m→WASM 属重复造轮子且被 aws-lc 阻塞。Web = 浏览器原生 WebRTC + HTML/JS（`web/index.html`）。
   详见 PR #16（已合并）。
-- **2026-08-03 UI 对齐 RustDesk**：Slint 主页/会话页/设置页按 RustDesk 桌面 UI 拆分对齐（#22–#25）。
+- **2026-08-03 桌面 UI 完善**：Slint 主页/会话页/设置页按主流远程桌面信息架构拆分（#22–#25）。
