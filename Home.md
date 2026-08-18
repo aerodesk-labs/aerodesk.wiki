@@ -17,8 +17,11 @@ AeroDesk 全平台远程桌面（WebRTC SFU + Rust 客户端核心）的产品�
 - [[Pitfalls|已踩坑记录（平台适配必读）]]
 - [[Screen-Sharing-Privacy|屏幕共享隐私方案（只让远端看到该看的内容）]]
 - [[Feature-Gap|功能差距分析（vs 主流商业远控）]]
+- [[AI-Audit|AI 审计方案（MCP 高危操作识别）]]
 
 ## 最近更新
+
+- **2026-08-18**：新增[[AI-Audit|AI-Audit]]——MCP 本地 LLM 识别高危远程操作，规则引擎兜底 + AI 降噪标注。
 
 - **2026-08-18**：新增[[Feature-Gap|Feature-Gap]]——按协作/运维/安全/网络/平台五类与主流商业远控对标，附 P0–P2 补差路线图。
 
