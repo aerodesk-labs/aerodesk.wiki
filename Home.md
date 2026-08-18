@@ -20,6 +20,6 @@ AeroDesk 全平台远程桌面（WebRTC SFU + Rust 客户端核心）的产品�
 
 ## 最近更新
 
-- **2026-08-18**：新增[[Screen-Sharing-Privacy|屏幕共享隐私方案]]——窗口级共享 + 发送端脱敏管线 + 熔断/审计。
+- **2026-08-18**：新增[[Screen-Sharing-Privacy|Screen-Sharing-Privacy]]——窗口级共享 + 发送端脱敏管线 + 熔断/审计。
 
 - **2026-08-03**：Web 端架构修订——浏览器原生 WebRTC（弃用 Slint/WASM，PR #16 已合并）；桌面 UI 完善（#22–#25）；服务端收口完成（#5 关闭）。
